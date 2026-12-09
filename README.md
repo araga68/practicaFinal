@@ -1,2 +1,2 @@
 # practicaFinal
-Lamine pañal sobrevalorado
+lamine anal sobrebalorado
